@@ -1,0 +1,10 @@
+[
+ {"url":"https://api.diversifi.trade/health","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade/v1/baskets/tvl","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade/%zz","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade/v1/baskets/%zz","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade/v1/baskets/%00","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade//v1/baskets","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade/v1/baskets%2f..%2fpositions","method":"GET","headers":["User-Agent: Mozilla/5.0"]},
+ {"url":"https://api.diversifi.trade/v1/positions%zz","method":"GET","headers":["User-Agent: Mozilla/5.0"]}
+]
